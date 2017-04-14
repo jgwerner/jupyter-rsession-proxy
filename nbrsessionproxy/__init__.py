@@ -1,3 +1,5 @@
+import utils.transport
+import utils.session
 from nbrsessionproxy.handlers import setup_handlers
 
 # Jupyter Extension points
